@@ -1,0 +1,8 @@
+#print("Hello World\nHello World")
+#print("Hello " + input("what is your name: ") + "!")
+#name = input("what is your name: ")
+#print(len(name))
+print("Welcome to the Band name Generator")
+city = input("Whats the name of the City you grew up in? \n")
+pet = input("what is your pet's name \n")
+print("Your band name could be " + city + " " + pet)
